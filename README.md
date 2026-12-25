@@ -1,0 +1,44 @@
+# Exploratory Mathematical Drafts (AI-Assisted, Unreviewed)
+
+> **Aviso importante / Important Notice:**
+> Estes documentos são **rascunhos exploratórios gerados com assistência intensiva de modelos de IA** (ChatGPT / OpenAI Codex, Claude, Gemini e Google Antigravity). **Nenhum deles passou por revisão por pares nem por verificação independente de um especialista humano.**
+>
+> Sou estudante de graduação em Engenharia de Produção (1º período), não sou matemático, e ainda não verifiquei de forma independente todas as demonstrações. Compilações em LaTeX, scripts em Python e checagens entre IAs **não equivalem** a validação matemática independente.
+>
+> Todos os PDFs trazem aviso na página 1 indicando que os resultados não estão confirmados. Este repositório existe exclusivamente para **transparência e busca de críticas, apontamento de erros, lacunas lógicas ou referências anteriores**.
+
+---
+
+## English Notice
+
+These manuscripts are **unreviewed exploratory drafts developed with extensive assistance from AI tools** (ChatGPT / OpenAI Codex, Claude, Gemini, and Google Antigravity). None of these tools is listed as an author.
+
+I am a first-semester undergraduate student in Production Engineering, not a mathematician. **The author has not yet independently verified all proofs. No human expert has reviewed this work. Results should be treated as unconfirmed. Corrections and prior references are welcome.**
+
+Automated LaTeX builds, Python scripts, and cross-checks between AI models do **not** constitute mathematical validation. Every PDF includes a page-1 notice stating that it is an unreviewed AI-assisted exploratory draft.
+
+---
+
+## Contents (Files in This Repository)
+
+- `MS01.pdf` (29 pp.) and `MS01_PUBLICACAO.zip` — Draft PDF, supplement PDF, LaTeX sources, and lightweight scripts (< 1 MB).
+- `MS02.pdf` (12 pp.) and `MS02_PUBLICACAO.zip` — Draft PDF, LaTeX sources, and Python check script (< 1 MB).
+- `MS03.pdf` (68 pp.) and `CollisionBound.pdf` (10 pp.) — Draft PDFs only. *(Note: "V55" in local folder names is merely an internal iteration counter, not a peer-reviewed version. The full computational supplement archive is ~10.3 GB, exceeds GitHub file size limits, and is not hosted here.)*
+- `manuscript.pdf` (26 pp.) and `ATIVACAO_LATENTE_PUBLICACAO.zip` — Latent Activation draft PDF, LaTeX sources, and lightweight scripts (< 1 MB).
+
+### SHA-256 Checksums (2026-12-25)
+
+| File | SHA-256 |
+|---|---|
+| `MS01.pdf` | `660613fa7f225e26575d7d6a254fd1262988ca6078cdad367a161c143d24291f` |
+| `MS01_PUBLICACAO.zip` | `e44a853da83b1099e7fc72ebf631732bfa888a8c59bbc1c3ca307f37fa5adf39` |
+| `MS02.pdf` | `18666050a102f4233c5da500a21c0e7fd62515d155a2861eb03840839f7c8710` |
+| `MS02_PUBLICACAO.zip` | `df5c825406193f476f7d55b5f1ede1b3124a87d0748fcfc12b00038770bc7c77` |
+| `MS03.pdf` | `c1619d149d8ee985f9665aae14257a772e20a2f2c6b716dc327d3d1611e88d0f` |
+| `CollisionBound.pdf` | `4f45d9c2382fdff75981b55d5f0f95ab76917e3f9fb005e666d7df0045cb95b0` |
+| `manuscript.pdf` | `d53635a25fb788cc692c8f86febd01fe2bd5e3f57c7ebaf37b9e38a041e0cea9` |
+| `ATIVACAO_LATENTE_PUBLICACAO.zip` | `d33e0c960d82e1b1086d7fe173ae5e466b34f624a7cef93703171bf6d907e689` |
+
+## Feedback
+
+If you spot mathematical errors, missing hypotheses, invalid steps, or prior literature that already covers or refutes any part of these drafts, please open an Issue in this repository.

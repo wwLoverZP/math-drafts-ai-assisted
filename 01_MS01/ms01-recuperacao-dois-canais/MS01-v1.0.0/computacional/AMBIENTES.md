@@ -1,0 +1,18 @@
+# Ambientes e custos por componente
+
+Os ambientes históricos identificam como as propostas e os controles foram produzidos. Apenas a última coluna é necessária para esta verificação. A biblioteca de intervalos é compartilhada. Duas precisões com FLINT não constituem independência numérica.
+
+| Componente | Ambiente e custo de desenvolvimento | Requisito desta edição |
+|---|---|---|
+| Suplemento v5 | CPython 3.12.10, python-flint 0.9.0, NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0 e mpmath 1.3.0. Os registros de sinais provêm de 24 tarefas de quarta ordem, 174 móveis e controles. | V5 usa CPython 3.12.10, biblioteca padrão. Regeneração das 202 tarefas fora do roteiro. |
+| A/C e painel do piloto | Verificação racional A/C em 3.12.10. O piloto anterior usou 3.12.14, NumPy 2.3.5 na primeira rodada, mpmath 1.3.0, gmpy2 2.3.2 e MPFR 4.2.2 na comparação. | AC e L05 usam apenas biblioteca padrão em 3.12.10. O painel abrange L05.2 e L05.3. |
+| F e comparação A02 | L05.3 e propostas em Windows 11 x64, CPython 3.12.10, NumPy 2.5.5, SciPy 1.18.1 e python-flint 0.9.0. Uma thread solicitada a BLAS, MKL e OpenMP no ajuste. Coberturas 128/256, auditoria alternativa F a 224 bits. | CPython 3.12.10, python-flint 0.9.0, FLINT 3.6.0. Sem SciPy ou NumPy na rota curta. |
+| A03, A05, Q, G01 | 3.12.10 e python-flint 0.9.0. FLINT 3.6.0 registrado em A05 e G01. Propostas A03 com NumPy 2.5.5 e SciPy 1.18.1. Q em 128/512 e 256/1.024 bits/células. G01 em 128 e 256 bits. | Mesmo ambiente curto de F. Sem importação das árvores por scripts históricos. |
+
+**Custos históricos em segundos**, incomparáveis como medições de latência. F usou 1,515 em ajuste, 0,354 em controle direto e 0,580/1,173 em cobertura. Preparo de 11,190 compartilhado. Repetições do conjunto em 70,923 e 89,752. Auditoria alternativa em 9,541. O painel de custos inclui picos cumulativos em bytes, sem atribuí-los a cada caso isoladamente. A02 histórico 1,329/3,585 e família 1,419/3,486 em cobertura. Laterais 1,186 no total. A03 aproximadamente 48,3 no desenvolvimento, inclusive a tentativa inicial inconclusiva. Q 13,362/62,525 em verificação contínua. G01 0,211/0,948 em triagem e 2,662/10,420 no controle alternativo. A comparação entre G01 e um prazo real de 100 ms exigiria horários de liberação, latência e critério de ação.
+
+**Preparação interna da RC2.** Ambiente virtual novo em Windows 11 x64 com CPython 3.12.10. Instalação offline de `python_flint-0.9.0-cp310-abi3-win_amd64.whl`, SHA-256 `8f1059536b7393e48b1444894c3b54ce1b961e4aa4a356e19217b26690f20db0`. A biblioteca reporta FLINT 3.6.0 e `pip check` não encontrou dependências quebradas. O pacote não distribui o wheel. As chamadas medem o tempo de parede incluindo os processos filhos. Custo de instalação, outras plataformas e reprodução externa independente permaneceram sem avaliação nessa etapa.
+
+**RC3 e RC4.** Uma execução externa assistida por IA sobre a RC3 em Windows PowerShell 5.1 comparou as onze projeções e os 16 controles usando a dependência fornecida à parte. A análise adicional sem FLINT foi parcial. A RC4 preserva o motor e os dados. O supervisor e os testes de controle mudaram. A repetição da RC4 é interna e se limita ao ambiente indicado.
+
+Para instalação offline no Windows, indique o caminho absoluto do CPython e uma pasta separada com apenas o wheel acima. Confira o SHA-256 antes de instalar em ambiente virtual novo, sem índice e sem cache, conforme o guia da edição. Sem essa dependência, é possível conferir os inventários, V5, AC, L05 e as recusas dos controles adversos. O cálculo positivo de A05 e a aprovação da bateria completa dependem de FLINT.

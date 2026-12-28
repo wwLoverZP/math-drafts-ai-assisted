@@ -21,6 +21,7 @@ Automated LaTeX builds, Python scripts, and cross-checks between AI models do **
 
 ## Contents (Files in This Repository)
 
+- [MS01 v1.0.0](01_MS01/ms01-recuperacao-dois-canais/MS01-v1.0.0/README.md) - Synthetic two-channel recovery study, reproducibility guide and verification software. [Download MS01 v1.0.0](01_MS01/MS01-v1.0.0.zip) · [SHA-256](01_MS01/MS01-v1.0.0.zip.sha256) · [Licenses for this edition](01_MS01/ms01-recuperacao-dois-canais/MS01-v1.0.0/README.md#termos).
 - `MS01.pdf` (29 pp.) and `MS01_PUBLICACAO.zip` — Draft PDF, supplement PDF, LaTeX sources, and lightweight scripts (< 1 MB).
 - `MS02.pdf` (12 pp.) and `MS02_PUBLICACAO.zip` — Draft PDF, LaTeX sources, and Python check script (< 1 MB).
 - `MS03.pdf` (68 pp.) and `CollisionBound.pdf` (10 pp.) — Draft PDFs only. *(Note: "V55" in local folder names is merely an internal iteration counter, not a peer-reviewed version. The full computational supplement archive is ~10.3 GB, exceeds GitHub file size limits, and is not hosted here.)*

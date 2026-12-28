@@ -47,3 +47,6 @@ if __name__ == "__main__":
     if (here / "MS01-RC2").is_dir():
         check(here / "MS01-RC2")
         check(here / "MS01-RC2" / "computacional")
+
+    check(here / "MS01-v1.0.0")
+    check(here / "MS01-v1.0.0" / "computacional")

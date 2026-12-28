@@ -1,5 +1,9 @@
 # Histórico
 
+## MS01-v1.0.0 · 28/12/2026
+
+Edição consolidada a partir da RC4, com licenças CC BY 4.0 e MIT por componente, atribuições, documentação e supervisor 1.2.0. As 66 afirmações da RC4 estão preservadas. O diretório MS01-RC2 permanece íntegro.
+
 ## Preparação local da RC2
 
 Os 49 arquivos de `MS01-RC2/` mantêm os bytes da edição de 27/12/2026. A raiz acrescenta esta apresentação, política de correções, configuração Git, verificador e manifesto geral. Nenhum certificado, dado, programa ou limiar foi ajustado.

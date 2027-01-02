@@ -58,3 +58,17 @@ Physical interpretation and experimental applications require independent valida
 ## Feedback
 
 If you spot mathematical errors, missing hypotheses, invalid steps, or prior literature that already covers or refutes any part of these drafts, please open an Issue in this repository.
+
+## MS02: 20-reference draft / Rascunho com 20 referências
+
+A separate 13-page draft is provided for critical feedback. It incorporates bibliographic additions and scope clarifications, remains unreviewed by a human expert, and is not mathematically validated. Automated builds and AI checks do not establish correctness.
+
+Este rascunho separado permanece não revisado por especialista humano e não validado. Compilações e checagens por IA não estabelecem a correção.
+
+The earlier 11-reference circulation files `MS02.pdf` and `MS02_PUBLICACAO.zip` remain unchanged. The new ZIP contains the PDF and six source files; it does not include the earlier check script.
+
+[20-reference PDF](02_MS02/MS02_20refs_unreviewed.pdf) | [PDF and sources ZIP](02_MS02/MS02_20refs_unreviewed.zip)
+
+SHA-256 PDF: `44b5b4a343e978752f16cf01b114dfa61b77d4aa11a7b8bc4f977a5093a35111`
+
+SHA-256 ZIP: `63a548bd2fd6410c71aa296b047bd01035d93dc38fc67604578466c452903713`

@@ -5,7 +5,7 @@
 >
 > Sou estudante de graduação em Engenharia de Produção (1º período), não sou matemático, e ainda não verifiquei de forma independente todas as demonstrações. Compilações em LaTeX, scripts em Python e checagens entre IAs **não equivalem** a validação matemática independente.
 >
-> Todos os PDFs trazem aviso na página 1 indicando que os resultados não estão confirmados. Este repositório existe exclusivamente para **transparência e busca de críticas, apontamento de erros, lacunas lógicas ou referências anteriores**.
+> Os manuscritos principais e CollisionBound.pdf trazem aviso na página 1; as mesmas ressalvas valem para os suplementos. Este repositório existe exclusivamente para **transparência e busca de críticas, apontamento de erros, lacunas lógicas ou referências anteriores**.
 
 ---
 
@@ -15,9 +15,24 @@ These manuscripts are **unreviewed exploratory drafts developed with extensive a
 
 I am a first-semester undergraduate student in Production Engineering, not a mathematician. **The author has not yet independently verified all proofs. No human expert has reviewed this work. Results should be treated as unconfirmed. Corrections and prior references are welcome.**
 
-Automated LaTeX builds, Python scripts, and cross-checks between AI models do **not** constitute mathematical validation. Every PDF includes a page-1 notice stating that it is an unreviewed AI-assisted exploratory draft.
+Automated LaTeX builds, Python scripts, and cross-checks between AI models do **not** constitute mathematical validation. The main manuscripts and CollisionBound.pdf carry a page-1 notice; the same limitations apply to supplementary materials.
 
 ---
+
+## Reading guide / Guia de leitura
+
+The four studies address different identification questions. Their hypotheses, sample counts and version numbers should not be transferred between manuscripts.
+
+- [MS01](01_MS01/): How many point observations distinguish two unordered Li-type survival channels, and how stable is parameter recovery on the stated box and time window?
+- [MS02](02_MS02/): Which active channels can be identified from na exact initial survival curve, and how can they be reconstructed? Its depth bound is algebraic, not a finite-sampling or noise-robustness guarantee.
+- [MS03](03_MS03_V55/): How many fixed observation times preserve the worst-case continuous-time uncertainty diameter under bounded observation error?
+- [Latent activation](04_ATIVACAO_LATENTE/): Can a survival curve identify the order-statistic rule in a fixed-order latente activation model under its stated count-distribution and ordering conditions?
+
+MS01 v5 and the separately published MS01 v1.0.0 expansion use different version series. The MS02 circulation ZIP here has 11 references.
+
+A interpretação física e as aplicações experimentais exigem validação independente. Os estudos têm hipóteses e critérios próprios.
+
+Physical interpretation and experimental applications require independent validation.
 
 ## Contents (Files in This Repository)
 
